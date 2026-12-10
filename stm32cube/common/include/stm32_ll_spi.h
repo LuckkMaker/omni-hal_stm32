@@ -4,7 +4,7 @@
  * @brief   Includes the SPI low-level driver header file
  * @attention
  *
- * Copyright (c) 2024-2026 LuckkMaker
+ * Copyright (c) 2026 LuckkMaker
  * All rights reserved.
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
